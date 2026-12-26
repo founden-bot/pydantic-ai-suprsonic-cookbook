@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "pydantic-ai-suprsonic-cookbook",
+  "description": "PydanticAI typed structured-output agent cookbooks powered by Suprsonic's 28 unified web-search, scrape, enrichment, voice, and video APIs & hosted MCP server.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    ".git",
+    "__pycache__"
+  ]
+}
