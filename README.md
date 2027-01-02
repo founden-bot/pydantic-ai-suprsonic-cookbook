@@ -13,6 +13,12 @@ export SUPRSONIC_API_KEY="omk_your_key_here"
 python smoke_test.py
 ```
 
+Or install via **Conda / Mamba** ([Anaconda.org](https://anaconda.org/suprsonic/pydantic-ai-suprsonic)):
+
+```bash
+conda install -c suprsonic pydantic-ai-suprsonic
+```
+
 ## Cost Comparison: One Suprsonic Key vs Fragmented Agent APIs
 
 Instead of paying several separate monthly SaaS minimums, every example in this repository runs on **one `SUPRSONIC_API_KEY`** and one **prepaid balance** ($0/month minimum):
